@@ -16,43 +16,28 @@ Your financial information is processed and stored on your device, with no accou
 
 ## A closer look
 
-### 01 · Track your spending
-
-<p align="center">
-  <img src="assets/spent-light.png" width="30%" alt="Spent" />
-  <img src="assets/calendar-light.png" width="30%" alt="Calendar" />
-</p>
-<p align="center"><strong>Spent · Transaction calendar</strong></p>
-
-Keep track of everyday payments, organize expenses by category and explore your transaction history by day or month.
-
-### 02 · See money coming in
-
-<p align="center">
-  <img src="assets/received-light.png" width="30%" alt="Received transactions" />
-</p>
-
-Review salary payments, transfers and other credits in a dedicated view.
-
-### 03 · Understand your finances
-
-<p align="center">
-  <img src="assets/analytics-light.png" width="30%" alt="Analytics and monthly budgets" />
-  <img src="assets/charts-light.png" width="30%" alt="Spending charts and category breakdown" />
-</p>
-<p align="center"><strong>Cash flow & budgets · Spending insights</strong></p>
-
-Compare income with expenses, identify spending patterns and stay on top of category-wise monthly budgets with alerts at 80% and 100% of your limit.
-
-### 04 · Make it yours
-
-<p align="center">
-  <img src="assets/profile-light.png" width="30%" alt="Profile and personal settings" />
-  <img src="assets/privacy-light.png" width="30%" alt="Privacy policy" />
-</p>
-<p align="center"><strong>Personal settings · Privacy centre</strong></p>
-
-Manage SMS tracking, personal preferences, exports, encrypted backups, app security and appearance in one place.
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><img src="assets/spent-light.png" width="116" alt="Spent" /></td>
+      <td align="center"><img src="assets/calendar-light.png" width="116" alt="Transaction calendar" /></td>
+      <td align="center"><img src="assets/received-light.png" width="116" alt="Received" /></td>
+      <td align="center"><img src="assets/analytics-light.png" width="116" alt="Analytics and budgets" /></td>
+      <td align="center"><img src="assets/charts-light.png" width="116" alt="Spending insights" /></td>
+      <td align="center"><img src="assets/profile-light.png" width="116" alt="Profile" /></td>
+      <td align="center"><img src="assets/privacy-light.png" width="116" alt="Privacy centre" /></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Spent</strong><br /><sub>Track everyday expenses.</sub></td>
+      <td align="center"><strong>Calendar</strong><br /><sub>Explore daily and monthly activity.</sub></td>
+      <td align="center"><strong>Received</strong><br /><sub>Review income and credits.</sub></td>
+      <td align="center"><strong>Analytics</strong><br /><sub>See cash flow and budget progress.</sub></td>
+      <td align="center"><strong>Insights</strong><br /><sub>Explore spending patterns.</sub></td>
+      <td align="center"><strong>Profile</strong><br /><sub>Manage your preferences and data.</sub></td>
+      <td align="center"><strong>Privacy</strong><br /><sub>Understand your data protection.</sub></td>
+    </tr>
+  </table>
+</div>
 
 *All previews use fictional demonstration transactions.*
 
